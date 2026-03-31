@@ -66,7 +66,11 @@ function getQuestions() {
     }
   };
 
-  myRequest.open("GET", "JS/questions.json", true);
+  myRequest.open(
+    "GET",
+    "https://raw.githubusercontent.com/El-Bssawy/Create-Quiz-Application/refs/heads/main/JS/questions.json",
+    true,
+  );
   myRequest.send();
 }
 
