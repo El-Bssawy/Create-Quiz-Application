@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Why We Use <br> Element",
+    "answer_1": "To Make Text Bold",
+    "answer_2": "To Make Text Italic",
+    "answer_3": "To Add Breakline",
+    "answer_4": "To Create Horizontal Line",
+    "right_answer": "To Add Breakline"
+  },
+  {
+    "title": "Is <img> Element Has Attribute href",
+    "answer_1": "Yes",
+    "answer_2": "No Its For Anchor Tag <a>",
+    "answer_3": "All Elements Has This Attribute",
+    "answer_4": "Answer 1 And 3 Is Right",
+    "right_answer": "No Its For Anchor Tag <a>"
+  },
+  {
+    "title": "How Can We Make Element Text Bold",
+    "answer_1": "Putting It Inside <b> Tag",
+    "answer_2": "Putting It Inside <strong> Tag",
+    "answer_3": "Customizing It With Font-Weight Property In CSS",
+    "answer_4": "All Answers Is Right",
+    "right_answer": "All Answers Is Right"
+  },
+  {
+    "title": "What Is The Right Hierarchy For Creating Part Of Page",
+    "answer_1": "<h2> Then <p> Then <h1> Then <p> Then <h3> Then <p> Then <img>",
+    "answer_2": "<h1> Then <p> Then <h3> Then <p> Then <h2> Then <p> Then <img>",
+    "answer_3": "<h2> Then <p> Then <h3> Then <p> Then <h1> Then <p> Then <img>",
+    "answer_4": "All Solutions Is Wrong",
+    "right_answer": "All Solutions Is Wrong"
+  },
+  {
+    "title": "How Can We Include External Page Inside Our HTML Page",
+    "answer_1": "By Using Include in HTML",
+    "answer_2": "By Using Load In HTML",
+    "answer_3": "By Using iFrame Tag",
+    "answer_4": "All Solutions Is Wrong",
+    "right_answer": "By Using iFrame Tag"
+  },
+  {
+    "title": "What Is The Tag That Not Exists in HTML",
+    "answer_1": "<object>",
+    "answer_2": "<basefont>",
+    "answer_3": "<abbr>",
+    "answer_4": "All Tags Is Exists in HTML",
+    "right_answer": "All Tags Is Exists in HTML"
+  },
+  {
+    "title": "How We Specify Document Type Of HTML5 Page",
+    "answer_1": "<DOCTYPE html>",
+    "answer_2": "<DOCTYPE html5>",
+    "answer_3": "<!DOCTYPE html5>",
+    "answer_4": "<!DOCTYPE html>",
+    "right_answer": "<!DOCTYPE html>"
+  },
+  {
+    "title": "What Is The Element Thats Not Exists in HTML5 Semantics",
+    "answer_1": "<article>",
+    "answer_2": "<section>",
+    "answer_3": "<blockquote>",
+    "answer_4": "<aside>",
+    "right_answer": "<blockquote>"
+  },
+  {
+    "title": "In HTML Can We Use This Way To Add Attributes",
+    "answer_1": "<div class='class-name'>",
+    "answer_2": "<div class=class-name>",
+    "answer_3": "<div class=\"class-name\">",
+    "answer_4": "All Is Right",
+    "right_answer": "All Is Right"
+  },
+  {
+    "title": "Which Element Is Used To Create An Interactive Widget That The User Can Open And Close?",
+    "answer_1": "<accordion>",
+    "answer_2": "<dialog>",
+    "answer_3": "<details>",
+    "answer_4": "<widget>",
+    "right_answer": "<details>"
+  },
+  {
+    "title": "What Is The Correct Way To Associate A <label> With An <input> Element?",
+    "answer_1": "Using 'for' Attribute In <label> And 'id' In <input>",
+    "answer_2": "Wrapping The <input> Directly Inside The <label>",
+    "answer_3": "Using 'name' Attribute In Both",
+    "answer_4": "Answer 1 And 2 Is Right",
+    "right_answer": "Answer 1 And 2 Is Right"
+  },
+  {
+    "title": "Which Attribute Is NOT Valid For The <meta> Element?",
+    "answer_1": "charset",
+    "answer_2": "name",
+    "answer_3": "href",
+    "answer_4": "content",
+    "right_answer": "href"
+  },
+  {
+    "title": "Which Of These Tags Is Considered Obsolete In HTML5 And Should Not Be Used?",
+    "answer_1": "<mark>",
+    "answer_2": "<center>",
+    "answer_3": "<time>",
+    "answer_4": "<wbr>",
+    "right_answer": "<center>"
+  },
+  {
+    "title": "How Do You Display The Less Than (<) Character In HTML Without Breaking The Code?",
+    "answer_1": "&less;",
+    "answer_2": "&lt;",
+    "answer_3": "\\<",
+    "answer_4": "&lthan;",
+    "right_answer": "&lt;"
+  },
+  {
+    "title": "What Does The 'defer' Attribute Do In A <script> Tag?",
+    "answer_1": "Prevents The Script From Running On Mobile Devices",
+    "answer_2": "Disables The Script Temporarily",
+    "answer_3": "Delays Script Execution Until The HTML Parser Has Finished",
+    "answer_4": "Loads The Script From A Secondary Server",
+    "right_answer": "Delays Script Execution Until The HTML Parser Has Finished"
+  },
+  {
+    "title": "Which Attribute Prevents A Form Or A Specific Input From Validating On Submit?",
+    "answer_1": "novalidate In <form>",
+    "answer_2": "formnovalidate In Submit <button>",
+    "answer_3": "disable-validation",
+    "answer_4": "Answer 1 And 2 Is Right",
+    "right_answer": "Answer 1 And 2 Is Right"
+  },
+  {
+    "title": "What Is The Default Value Of The 'type' Attribute For A <button> Element Inside A <form>?",
+    "answer_1": "button",
+    "answer_2": "submit",
+    "answer_3": "reset",
+    "answer_4": "It Has No Default Value",
+    "right_answer": "submit"
+  },
+  {
+    "title": "Which Tag Is Used To Specify Multiple Media Resources For Elements Like <video> And <audio>?",
+    "answer_1": "<src>",
+    "answer_2": "<media>",
+    "answer_3": "<source>",
+    "answer_4": "<link>",
+    "right_answer": "<source>"
+  },
+  {
+    "title": "What Is The Purpose Of The <wbr> Tag In HTML?",
+    "answer_1": "To Create A Bold Text",
+    "answer_2": "To Specify A Word Break Opportunity",
+    "answer_3": "To Create A Horizontal Line",
+    "answer_4": "To Define A Web Resource",
+    "right_answer": "To Specify A Word Break Opportunity"
+  },
+  {
+    "title": "Which Attribute Is Used To Define The Relationship Between The Current Document And The Linked Resource In A <link> Tag?",
+    "answer_1": "rel",
+    "answer_2": "href",
+    "answer_3": "type",
+    "answer_4": "media",
+    "right_answer": "rel"
+  }
+]
